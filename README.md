@@ -4,6 +4,17 @@ A small Flask app for uploading CSV files and viewing them as tables or simple c
 
 Browser demo: https://sobitkarki1.github.io/flask-csv-visualizer/
 
+PyPI: https://pypi.org/project/flask-csv-visualizer/0.1.0/
+
+## Install
+
+```powershell
+py -m pip install flask-csv-visualizer
+flask-csv-visualizer
+```
+
+Open `http://127.0.0.1:5000`.
+
 ## Run locally
 
 ```powershell

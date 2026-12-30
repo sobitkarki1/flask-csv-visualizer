@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flask-csv-visualizer"
+version = "0.1.0"
+description = "Upload CSV files and explore them as tables and charts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "S. Karki"}]
+dependencies = ["Flask>=3.0,<4.0"]
+optional-dependencies.test = ["pytest>=8.0,<9.0"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Framework :: Flask",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/sobitkarki1/flask-csv-visualizer"
+Source = "https://github.com/sobitkarki1/flask-csv-visualizer"
+
+[project.scripts]
+flask-csv-visualizer = "flask_csv_visualizer.__main__:main"
+
+[tool.setuptools]
+packages = ["flask_csv_visualizer", "flask_csv_visualizer.templates"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+flask_csv_visualizer = ["templates/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
